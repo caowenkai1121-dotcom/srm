@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.QualityStandardMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.QualityStandard">
+        <id column="id" property="id"/>
+        <result column="standard_name" property="standardName"/>
+        <result column="category_id" property="categoryId"/>
+        <result column="inspection_item" property="inspectionItem"/>
+        <result column="inspection_method" property="inspectionMethod"/>
+        <result column="standard_value" property="standardValue"/>
+        <result column="tolerance" property="tolerance"/>
+        <result column="status" property="status"/>
+        <result column="create_time" property="createTime"/>
+        <result column="create_by" property="createBy"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="update_by" property="updateBy"/>
+        <result column="deleted" property="deleted"/>
+        <result column="remark" property="remark"/>
+    </resultMap>
+
+</mapper>

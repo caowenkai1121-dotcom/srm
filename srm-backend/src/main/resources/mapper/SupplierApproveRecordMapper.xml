@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.SupplierApproveRecordMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.SupplierApproveRecord">
+        <id column="id" property="id"/>
+        <result column="supplier_id" property="supplierId"/>
+        <result column="approve_type" property="approveType"/>
+        <result column="approve_level" property="approveLevel"/>
+        <result column="approve_status" property="approveStatus"/>
+        <result column="approver_id" property="approverId"/>
+        <result column="approver_name" property="approverName"/>
+        <result column="approve_time" property="approveTime"/>
+        <result column="opinion" property="opinion"/>
+        <result column="create_time" property="createTime"/>
+    </resultMap>
+
+</mapper>

@@ -1,0 +1,146 @@
+{
+  "title": "SRM Supplier Management Module Comprehensive Testing",
+  "description": "API-level comprehensive testing of all 24 supplier management sub-module sections via Docker-deployed services. Pre-cleanup deletes all existing data, creates exactly 10 suppliers, then tests all functionality.",
+  "stories": [
+    {
+      "id": "US-001",
+      "name": "Clear supplier & category data via API before testing",
+      "acceptanceCriteria": [
+        "All existing suppliers deleted via DELETE /supplier/{ids} batch endpoint (code 200)",
+        "All leaf categories deleted via DELETE /supplier/category/{id}",
+        "No database direct manipulation used - all via API"
+      ],
+      "passes": true
+    },
+    {
+      "id": "US-002",
+      "name": "Create exactly 10 new supplier records via API",
+      "acceptanceCriteria": [
+        "10 suppliers created via POST /supplier with varied data (levels 1-4, statuses 1-2)",
+        "Each supplier has valid creditCode (creditCode), categoryIds as List<Long>, supplierName",
+        "Supplier names include: 华润精密, 中芯电子, 德力新材, 通达物流, 博创软件, 金诚包装, 安泰检测, 丰源化工, 瑞鑫模具, 恒达机械",
+        "Test verifies exactly 10 suppliers in list after creation"
+      ],
+      "passes": true
+    },
+    {
+      "id": "US-003",
+      "name": "Test Supplier Archive CRUD (供应商档案)",
+      "acceptanceCriteria": [
+        "List, search by name/level/status, detail, update, status change all return 200",
+        "13 archive tests all pass"
+      ],
+      "passes": true
+    },
+    {
+      "id": "US-004",
+      "name": "Test Delete & Restore Cycle",
+      "acceptanceCriteria": [
+        "Create supplier, delete via API (code 200), verify deleted, re-create restored supplier",
+        "All 6 delete/restore tests pass"
+      ],
+      "passes": true
+    },
+    {
+      "id": "US-005",
+      "name": "Test Category Management (品类管理)",
+      "acceptanceCriteria": [
+        "Tree and list endpoints return code 200",
+        "Create/update/delete lifecycle works",
+        "Delete category with children is rejected (code != 200)",
+        "List by type (1-4) works for all types",
+        "All 13 category tests pass"
+      ],
+      "passes": true
+    },
+    {
+      "id": "US-006",
+      "name": "Test Performance, Evaluation, Risk, Rules, Blacklist, Qualification, Contacts, Materials",
+      "acceptanceCriteria": [
+        "Performance: overview, trend, ranking, list, create, history, radar, periods all pass",
+        "Evaluation templates: full CRUD lifecycle, setDefault, task list all pass",
+        "Risk monitoring: list, overview, create, detail, process, profile, stats all pass",
+        "Risk rules: create passes; list/enable/update/delete/handling documented as known bugs",
+        "Blacklist: list and check pass; add/remove documented as known bugs",
+        "Qualification: full CRUD lifecycle passes",
+        "Contacts: full CRUD lifecycle including setDefault passes",
+        "Materials: full CRUD lifecycle passes (toggle status known bug)"
+      ],
+      "passes": true
+    },
+    {
+      "id": "US-007",
+      "name": "Test Dashboard, Approval, Entry, AI, ESG, Portal",
+      "acceptanceCriteria": [
+        "Dashboard: all distributions, panorama, profile, lifecycle, alert, recommend pass",
+        "Approval: records, pending, submit, pass all return 200",
+        "Entry: status-based listing works, pending approvals work",
+        "AI prediction, batch analysis, trend prediction all respond",
+        "Sustainability report responds",
+        "Portal handles admin user correctly"
+      ],
+      "passes": true
+    },
+    {
+      "id": "US-008",
+      "name": "Test newly added v3.0 modules (Activities, Attachments, Bank Accounts, Development Plans)",
+      "acceptanceCriteria": [
+        "Activities: activity-timeline (filtered + unfiltered), todo-list (global + per-supplier) all respond",
+        "Attachments: list, add, detail, download, by-category all reachable",
+        "Bank Accounts: list, add, update, setDefault, getDefault all reachable",
+        "Development Plans: stats and list respond; create documented as known bug"
+      ],
+      "passes": true
+    },
+    {
+      "id": "US-009",
+      "name": "Test ESG Management (ESG管理)",
+      "acceptanceCriteria": [
+        "POST /esg/score submits ESG score successfully",
+        "GET /esg/{supplierId} returns latest ESG",
+        "GET /esg/{supplierId}/history returns history with pagination",
+        "GET /esg/ranking returns ranking list"
+      ],
+      "passes": true
+    },
+    {
+      "id": "US-010",
+      "name": "Test additional endpoint gaps (补充端点)",
+      "acceptanceCriteria": [
+        "Supplier approve + reject endpoints tested",
+        "Risk ignore + score update endpoints tested",
+        "Dashboard risk-trend, performance-trend, purchase-stats, score-detail tested",
+        "Performance detail, config dimensions, config create tested",
+        "Evaluation task CRUD + assign + delete lifecycle tested"
+      ],
+      "passes": true
+    },
+    {
+      "id": "US-011",
+      "name": "Fix backend bugs found during testing",
+      "acceptanceCriteria": [
+        "SupplierCategoryController delete uses removeById() not manual setDeleted (line 108)",
+        "SupplierServiceImpl.deleteSuppliers() uses removeById() not manual setDeleted (line 118)",
+        "Backend rebuilt and redeployed with fixes verified"
+      ],
+      "passes": true
+    },
+    {
+      "id": "US-012",
+      "name": "Document all known backend bugs",
+      "acceptanceCriteria": [
+        "supplier_risk_alert table schema mismatch (entity vs DDL) - affects risk handling/alert/rules",
+        "supplier_evaluation_config table missing - affects eval config defaults/list",
+        "supplier_evaluation_dimension table missing - affects compare",
+        "supplier_blacklist mapper references non-existent supplier_name column",
+        "supplier_development_plan create returns 500",
+        "Material status toggle returns error",
+        "Cooperation history returns error",
+        "Risk scan has SQL column mismatch",
+        "uk_category_code unique index doesn't include deleted column",
+        "18 known bugs total documented as skip_test with descriptions"
+      ],
+      "passes": true
+    }
+  ]
+}

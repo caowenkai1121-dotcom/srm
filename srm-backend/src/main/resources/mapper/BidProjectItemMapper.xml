@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.BidProjectItemMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.BidProjectItem">
+        <id column="id" property="id"/>
+        <result column="project_id" property="projectId"/>
+        <result column="item_code" property="itemCode"/>
+        <result column="item_name" property="itemName"/>
+        <result column="specification" property="specification"/>
+        <result column="unit" property="unit"/>
+        <result column="quantity" property="quantity"/>
+        <result column="estimated_price" property="estimatedPrice"/>
+        <result column="estimated_amount" property="estimatedAmount"/>
+        <result column="delivery_date" property="deliveryDate"/>
+        <result column="quality_requirement" property="qualityRequirement"/>
+        <result column="technical_params" property="technicalParams"/>
+        <result column="remark" property="remark"/>
+        <result column="sort" property="sortOrder"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="create_by" property="createBy"/>
+        <result column="update_by" property="updateBy"/>
+        <result column="deleted" property="deleted"/>
+    </resultMap>
+
+    <select id="selectByProjectId" resultMap="BaseResultMap">
+        SELECT * FROM bid_project_item
+        WHERE project_id = #{projectId} AND deleted = 0
+        ORDER BY sort ASC
+    </select>
+
+    <insert id="batchInsert" parameterType="java.util.List">
+        INSERT INTO bid_project_item (project_id, item_code, item_name, specification, unit, quantity,
+            estimated_price, estimated_amount, delivery_date, quality_requirement, technical_params, remark, sort, create_by)
+        VALUES
+        <foreach collection="list" item="item" separator=",">
+            (#{item.projectId}, #{item.itemCode}, #{item.itemName}, #{item.specification}, #{item.unit}, #{item.quantity},
+            #{item.estimatedPrice}, #{item.estimatedAmount}, #{item.deliveryDate}, #{item.qualityRequirement}, #{item.technicalParams}, #{item.remark}, #{item.sortOrder}, #{item.createBy})
+        </foreach>
+    </insert>
+
+    <delete id="deleteByProjectId">
+        UPDATE bid_project_item SET deleted = 1 WHERE project_id = #{projectId}
+    </delete>
+
+</mapper>

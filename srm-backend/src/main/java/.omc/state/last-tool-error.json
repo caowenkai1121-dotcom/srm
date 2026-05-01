@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"echo \\\"=== Remaining javax ===\\\" && grep -rn \\\"javax\\\\.\\\" . --include=\\\"*.java\\\" | wc -l && echo \\\"=== Remaining springfox ===\\\" && grep -rn \\\"springfox\\\" . --include=\\\"*.java\\\" | wc -l &&...",
+  "error": "Exit code 2\n=== Remaining javax ===\n1\n=== Remaining springfox ===\n1\n=== Config files ===\nls: cannot access 'config/': No such file or directory",
+  "timestamp": "2026-04-30T02:45:34.858Z",
+  "retry_count": 1
+}

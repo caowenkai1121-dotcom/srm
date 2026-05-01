@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.SupplierEvaluationDetailMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.SupplierEvaluationDetail">
+        <id column="id" property="id"/>
+        <result column="task_id" property="taskId"/>
+        <result column="supplier_id" property="supplierId"/>
+        <result column="evaluator_id" property="evaluatorId"/>
+        <result column="evaluator_name" property="evaluatorName"/>
+        <result column="dimension_code" property="dimensionCode"/>
+        <result column="dimension_name" property="dimensionName"/>
+        <result column="weight" property="weight"/>
+        <result column="score" property="score"/>
+        <result column="weight_score" property="weightScore"/>
+        <result column="comment" property="comment"/>
+        <result column="submit_time" property="submitTime"/>
+        <result column="create_time" property="createTime"/>
+    </resultMap>
+
+</mapper>

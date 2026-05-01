@@ -1,0 +1,186 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e7]: 虎
+        - generic [ref=e8]: 皇家小虎SRM
+      - menubar [ref=e12]:
+        - menuitem "首页" [ref=e13] [cursor=pointer]:
+          - generic [ref=e15]: 首页
+        - menuitem "系统管理" [ref=e16]:
+          - generic [ref=e17] [cursor=pointer]:
+            - img [ref=e19]
+            - generic [ref=e21]: 系统管理
+            - img [ref=e23]
+        - menuitem "供应商管理" [ref=e25]:
+          - generic [ref=e26] [cursor=pointer]:
+            - img [ref=e28]
+            - generic [ref=e32]: 供应商管理
+            - img [ref=e34]
+        - menuitem "采购寻源" [ref=e36]:
+          - generic [ref=e37] [cursor=pointer]:
+            - img [ref=e39]
+            - generic [ref=e41]: 采购寻源
+            - img [ref=e43]
+        - menuitem "供应商门户" [ref=e45]:
+          - generic [ref=e46] [cursor=pointer]:
+            - img [ref=e48]
+            - generic [ref=e52]: 供应商门户
+            - img [ref=e54]
+        - menuitem "质量管理" [expanded] [ref=e56]:
+          - generic [ref=e57] [cursor=pointer]:
+            - img [ref=e59]
+            - generic [ref=e62]: 质量管理
+            - img [ref=e64]
+          - menu:
+            - menuitem "质检标准" [ref=e66] [cursor=pointer]:
+              - img [ref=e68]
+              - generic [ref=e70]: 质检标准
+            - menuitem "质检记录" [ref=e71] [cursor=pointer]:
+              - generic [ref=e73]: 质检记录
+            - menuitem "客诉管理" [ref=e74] [cursor=pointer]:
+              - generic [ref=e76]: 客诉管理
+            - menuitem "批次追溯" [ref=e77] [cursor=pointer]:
+              - img [ref=e79]
+              - generic [ref=e82]: 批次追溯
+            - menuitem "8D CAPA" [ref=e83] [cursor=pointer]:
+              - img [ref=e85]
+              - generic [ref=e87]: 8D CAPA
+        - menuitem "财务管理" [ref=e88]:
+          - generic [ref=e89] [cursor=pointer]:
+            - img [ref=e91]
+            - generic [ref=e95]: 财务管理
+            - img [ref=e97]
+        - menuitem "消息通知" [ref=e99] [cursor=pointer]:
+          - img [ref=e101]
+          - generic [ref=e105]: 消息通知
+        - menuitem "数据分析" [ref=e106]:
+          - generic [ref=e107] [cursor=pointer]:
+            - generic [ref=e109]: 数据分析
+            - img [ref=e111]
+    - generic [ref=e115]:
+      - generic [ref=e116]:
+        - navigation "面包屑" [ref=e118]:
+          - generic [ref=e119]:
+            - link "质量管理" [ref=e120]
+            - text: /
+          - link "8D CAPA" [ref=e122]
+        - generic [ref=e123]:
+          - generic [ref=e124] [cursor=pointer]:
+            - generic [ref=e125]:
+              - img
+            - superscript [ref=e129]: "12"
+          - superscript [ref=e132] [cursor=pointer]: "3"
+          - img [ref=e135] [cursor=pointer]
+          - 'button "ç³»ç»Ÿç®¡ç†å‘˜ 管理员" [ref=e138] [cursor=pointer]':
+            - img [ref=e140]
+            - generic [ref=e141]:
+              - generic [ref=e142]: "ç³»ç»Ÿç®¡ç\x90†å‘˜"
+              - generic [ref=e143]: 管理员
+      - generic [ref=e146]:
+        - generic [ref=e149]:
+          - generic [ref=e150]:
+            - generic [ref=e151]: 报告编号
+            - textbox "报告编号" [ref=e155]:
+              - /placeholder: 请输入报告编号
+          - generic [ref=e156]:
+            - generic [ref=e157]: 供应商
+            - textbox "供应商" [ref=e161]:
+              - /placeholder: 请输入供应商名称
+          - generic [ref=e162]:
+            - generic [ref=e163]: 严重程度
+            - generic [ref=e166] [cursor=pointer]:
+              - generic:
+                - combobox "严重程度" [ref=e168]
+                - generic: 请选择严重程度
+              - img [ref=e171]
+          - generic [ref=e173]:
+            - generic [ref=e174]: 状态
+            - generic [ref=e177] [cursor=pointer]:
+              - generic:
+                - combobox "状态" [ref=e179]
+                - generic: 请选择状态
+              - img [ref=e182]
+          - generic [ref=e185]:
+            - button "查询" [ref=e186] [cursor=pointer]:
+              - generic [ref=e187]:
+                - img [ref=e189]
+                - text: 查询
+            - button "重置" [ref=e191] [cursor=pointer]:
+              - generic [ref=e192]:
+                - img [ref=e194]
+                - text: 重置
+        - generic [ref=e196]:
+          - generic [ref=e200]:
+            - generic [ref=e201]: 进行中
+            - generic [ref=e202]: "0"
+          - generic [ref=e203]:
+            - img [ref=e206]
+            - generic [ref=e209]:
+              - generic [ref=e210]: 已完成
+              - generic [ref=e211]: "0"
+          - generic [ref=e212]:
+            - img [ref=e215]
+            - generic [ref=e217]:
+              - generic [ref=e218]: 超期未完成
+              - generic [ref=e219]: "0"
+          - generic [ref=e220]:
+            - img [ref=e223]
+            - generic [ref=e225]:
+              - generic [ref=e226]: 本月新建
+              - generic [ref=e227]: "0"
+        - generic [ref=e229]:
+          - button "新建8D报告" [ref=e231] [cursor=pointer]:
+            - generic [ref=e232]:
+              - img [ref=e234]
+              - text: 新建8D报告
+          - generic [ref=e236]:
+            - generic [ref=e237]:
+              - table [ref=e239]:
+                - rowgroup [ref=e250]:
+                  - row "报告编号 责任供应商 问题描述 严重程度 当前步骤 状态 创建人 创建时间 操作" [ref=e251]:
+                    - columnheader "报告编号" [ref=e252]:
+                      - generic [ref=e253]: 报告编号
+                    - columnheader "责任供应商" [ref=e254]:
+                      - generic [ref=e255]: 责任供应商
+                    - columnheader "问题描述" [ref=e256]:
+                      - generic [ref=e257]: 问题描述
+                    - columnheader "严重程度" [ref=e258]:
+                      - generic [ref=e259]: 严重程度
+                    - columnheader "当前步骤" [ref=e260]:
+                      - generic [ref=e261]: 当前步骤
+                    - columnheader "状态" [ref=e262]:
+                      - generic [ref=e263]: 状态
+                    - columnheader "创建人" [ref=e264]:
+                      - generic [ref=e265]: 创建人
+                    - columnheader "创建时间" [ref=e266]:
+                      - generic [ref=e267]: 创建时间
+                    - columnheader "操作" [ref=e268]:
+                      - generic [ref=e269]: 操作
+              - generic [ref=e273]:
+                - table:
+                  - rowgroup
+                - generic [ref=e275]: 暂无数据
+            - img [ref=e279]
+          - generic [ref=e282]:
+            - generic [ref=e283]: 共 0 条
+            - generic [ref=e286] [cursor=pointer]:
+              - generic:
+                - combobox [ref=e288]
+                - generic [ref=e289]: 10条/页
+              - img [ref=e292]
+            - button "上一页" [disabled] [ref=e294]:
+              - generic:
+                - img
+            - list [ref=e295]:
+              - listitem "第 1 页" [ref=e296]: "1"
+            - button "下一页" [disabled] [ref=e297]:
+              - generic:
+                - img
+            - generic [ref=e298]:
+              - generic [ref=e299]: 前往
+              - spinbutton "页" [ref=e302]: "1"
+              - generic [ref=e303]: 页
+  - alert [ref=e304]:
+    - img [ref=e306]
+    - paragraph [ref=e308]: 系统异常，请联系管理员

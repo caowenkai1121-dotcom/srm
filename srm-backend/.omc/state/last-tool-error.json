@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"TOKEN=$(curl -s -X POST localhost:8080/api/auth/login -H 'Content-Type: application/json' -d '{\\\"username\\\":\\\"admin\\\",\\\"password\\\":\\\"123456\\\"}' | python3 -c \\\"import sys,json; print(json.l...",
+  "error": "Exit code 56\nToken length: 0",
+  "timestamp": "2026-04-30T15:39:00.757Z",
+  "retry_count": 2
+}

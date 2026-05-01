@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.BidEvaluationCriteriaMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.BidEvaluationCriteria">
+        <id column="id" property="id"/>
+        <result column="project_id" property="projectId"/>
+        <result column="criteria_type" property="criteriaType"/>
+        <result column="criteria_name" property="criteriaName"/>
+        <result column="criteria_desc" property="criteriaDesc"/>
+        <result column="max_score" property="maxScore"/>
+        <result column="weight" property="weight"/>
+        <result column="scoring_rule" property="scoringRule"/>
+        <result column="scoring_method" property="scoringMethod"/>
+        <result column="formula" property="formula"/>
+        <result column="sort" property="sortOrder"/>
+        <result column="is_required" property="isRequired"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="create_by" property="createBy"/>
+        <result column="deleted" property="deleted"/>
+    </resultMap>
+
+    <select id="selectByProjectId" resultMap="BaseResultMap">
+        SELECT * FROM bid_evaluation_criteria
+        WHERE project_id = #{projectId} AND deleted = 0
+        ORDER BY criteria_type ASC, sort ASC
+    </select>
+
+</mapper>

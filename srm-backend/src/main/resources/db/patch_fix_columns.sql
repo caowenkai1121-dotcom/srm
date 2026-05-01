@@ -1,0 +1,24 @@
+SET NAMES utf8mb4;
+
+-- 修复数据库缺失列
+
+-- 修复 sys_oper_log 表
+ALTER TABLE sys_oper_log ADD COLUMN IF NOT EXISTS operation_type VARCHAR(50) COMMENT '操作类型';
+ALTER TABLE sys_oper_log ADD COLUMN IF NOT EXISTS operation_type_text VARCHAR(100) COMMENT '操作类型文本';
+ALTER TABLE sys_oper_log ADD COLUMN IF NOT EXISTS module_text VARCHAR(100) COMMENT '模块文本';
+ALTER TABLE sys_oper_log ADD COLUMN IF NOT EXISTS title VARCHAR(200) COMMENT '操作标题';
+ALTER TABLE sys_oper_log ADD COLUMN IF NOT EXISTS method VARCHAR(200) COMMENT '方法名';
+ALTER TABLE sys_oper_log ADD COLUMN IF NOT EXISTS request_method VARCHAR(10) COMMENT '请求方法';
+ALTER TABLE sys_oper_log ADD COLUMN IF NOT EXISTS request_url VARCHAR(500) COMMENT '请求URL';
+ALTER TABLE sys_oper_log ADD COLUMN IF NOT EXISTS location VARCHAR(100) COMMENT '操作地点';
+ALTER TABLE sys_oper_log ADD COLUMN IF NOT EXISTS browser VARCHAR(100) COMMENT '浏览器';
+ALTER TABLE sys_oper_log ADD COLUMN IF NOT EXISTS os VARCHAR(100) COMMENT '操作系统';
+ALTER TABLE sys_oper_log ADD COLUMN IF NOT EXISTS status_text VARCHAR(50) COMMENT '状态文本';
+ALTER TABLE sys_oper_log ADD COLUMN IF NOT EXISTS duration BIGINT COMMENT '执行时长(毫秒)';
+
+-- 修复 supplier 表
+ALTER TABLE supplier ADD COLUMN IF NOT EXISTS company_nature VARCHAR(50) COMMENT '企业性质';
+ALTER TABLE supplier ADD COLUMN IF NOT EXISTS contact_person VARCHAR(50) COMMENT '联系人';
+ALTER TABLE supplier ADD COLUMN IF NOT EXISTS contact_phone VARCHAR(20) COMMENT '联系电话';
+ALTER TABLE supplier ADD COLUMN IF NOT EXISTS contact_email VARCHAR(100) COMMENT '联系邮箱';
+ALTER TABLE supplier ADD COLUMN IF NOT EXISTS bank_name VARCHAR(100) COMMENT '开户银行';

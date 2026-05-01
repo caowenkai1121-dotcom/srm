@@ -1,0 +1,219 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e7]: 虎
+      - generic [ref=e8]: 皇家小虎SRM
+    - menubar [ref=e12]:
+      - menuitem "首页" [ref=e13] [cursor=pointer]:
+        - generic [ref=e15]: 首页
+      - menuitem "系统管理" [ref=e16]:
+        - generic [ref=e17] [cursor=pointer]:
+          - img [ref=e19]
+          - generic [ref=e21]: 系统管理
+          - img [ref=e23]
+      - menuitem "供应商管理" [expanded] [ref=e25]:
+        - generic [ref=e26] [cursor=pointer]:
+          - img [ref=e28]
+          - generic [ref=e32]: 供应商管理
+          - img [ref=e34]
+        - menu:
+          - menuitem "品类管理" [ref=e36] [cursor=pointer]:
+            - img [ref=e38]
+            - generic [ref=e40]: 品类管理
+          - menuitem "供应商准入" [ref=e41] [cursor=pointer]:
+            - img [ref=e43]
+            - generic [ref=e45]: 供应商准入
+          - menuitem "供应商档案" [ref=e46] [cursor=pointer]:
+            - img [ref=e48]
+            - generic [ref=e50]: 供应商档案
+          - menuitem "绩效评估" [ref=e51] [cursor=pointer]:
+            - img [ref=e53]
+            - generic [ref=e55]: 绩效评估
+          - menuitem "风险监控" [ref=e56] [cursor=pointer]:
+            - img [ref=e58]
+            - generic [ref=e60]: 风险监控
+          - menuitem "黑名单管理" [ref=e61] [cursor=pointer]:
+            - img [ref=e63]
+            - generic [ref=e66]: 黑名单管理
+          - menuitem "供应商全景" [ref=e67] [cursor=pointer]:
+            - generic [ref=e69]: 供应商全景
+          - menuitem "发展计划" [ref=e70] [cursor=pointer]:
+            - img [ref=e72]
+            - generic [ref=e74]: 发展计划
+      - menuitem "采购寻源" [ref=e75]:
+        - generic [ref=e76] [cursor=pointer]:
+          - img [ref=e78]
+          - generic [ref=e80]: 采购寻源
+          - img [ref=e82]
+      - menuitem "供应商门户" [ref=e84]:
+        - generic [ref=e85] [cursor=pointer]:
+          - img [ref=e87]
+          - generic [ref=e91]: 供应商门户
+          - img [ref=e93]
+      - menuitem "质量管理" [ref=e95]:
+        - generic [ref=e96] [cursor=pointer]:
+          - img [ref=e98]
+          - generic [ref=e101]: 质量管理
+          - img [ref=e103]
+      - menuitem "财务管理" [ref=e105]:
+        - generic [ref=e106] [cursor=pointer]:
+          - img [ref=e108]
+          - generic [ref=e112]: 财务管理
+          - img [ref=e114]
+      - menuitem "消息通知" [ref=e116] [cursor=pointer]:
+        - img [ref=e118]
+        - generic [ref=e122]: 消息通知
+      - menuitem "数据分析" [ref=e123]:
+        - generic [ref=e124] [cursor=pointer]:
+          - generic [ref=e126]: 数据分析
+          - img [ref=e128]
+  - generic [ref=e132]:
+    - generic [ref=e133]:
+      - navigation "面包屑" [ref=e135]:
+        - generic [ref=e136]:
+          - link "供应商管理" [ref=e137]
+          - text: /
+        - link "品类管理" [ref=e139]
+      - generic [ref=e140]:
+        - generic [ref=e141] [cursor=pointer]:
+          - generic [ref=e142]:
+            - img
+          - superscript [ref=e146]: "12"
+        - superscript [ref=e149] [cursor=pointer]: "3"
+        - img [ref=e152] [cursor=pointer]
+        - 'button "ç³»ç»Ÿç®¡ç†å‘˜ 管理员" [ref=e155] [cursor=pointer]':
+          - img [ref=e157]
+          - generic [ref=e158]:
+            - generic [ref=e159]: "ç³»ç»Ÿç®¡ç\x90†å‘˜"
+            - generic [ref=e160]: 管理员
+    - generic [ref=e164]:
+      - generic [ref=e166]:
+        - generic [ref=e167]: 品类列表
+        - button "新增" [ref=e168] [cursor=pointer]:
+          - generic [ref=e169]:
+            - img [ref=e171]
+            - text: 新增
+      - generic [ref=e174]:
+        - generic [ref=e175]:
+          - table [ref=e177]:
+            - rowgroup [ref=e187]:
+              - row "品类名称 品类编码 品类类型 排序 状态 创建时间 备注 操作" [ref=e188]:
+                - columnheader "品类名称" [ref=e189]:
+                  - generic [ref=e190]: 品类名称
+                - columnheader "品类编码" [ref=e191]:
+                  - generic [ref=e192]: 品类编码
+                - columnheader "品类类型" [ref=e193]:
+                  - generic [ref=e194]: 品类类型
+                - columnheader "排序" [ref=e195]:
+                  - generic [ref=e196]: 排序
+                - columnheader "状态" [ref=e197]:
+                  - generic [ref=e198]: 状态
+                - columnheader "创建时间" [ref=e199]:
+                  - generic [ref=e200]: 创建时间
+                - columnheader "备注" [ref=e201]:
+                  - generic [ref=e202]: 备注
+                - columnheader "操作" [ref=e203]:
+                  - generic [ref=e204]: 操作
+          - table [ref=e209]:
+            - rowgroup [ref=e219]:
+              - 'row "åŽŸè¾…ææ–™ YFCL 物料 1 2026-04-30T11:57:09 新增 编辑 删除" [ref=e220]':
+                - 'cell "åŽŸè¾…ææ–™" [ref=e221]':
+                  - generic [ref=e222]: "åŽŸè¾…æ\x9d\x90æ–™"
+                - cell "YFCL" [ref=e223]:
+                  - generic [ref=e224]: YFCL
+                - cell "物料" [ref=e225]:
+                  - generic [ref=e226]:
+                    - generic:
+                      - generic: 物料
+                - cell "1" [ref=e227]:
+                  - generic [ref=e228]: "1"
+                - cell [ref=e229]:
+                  - generic [ref=e231]:
+                    - switch [checked]
+                - cell "2026-04-30T11:57:09" [ref=e234]:
+                  - generic [ref=e235]: 2026-04-30T11:57:09
+                - cell [ref=e236]
+                - cell "新增 编辑 删除" [ref=e237]:
+                  - generic [ref=e239]:
+                    - button "新增" [ref=e240] [cursor=pointer]:
+                      - generic [ref=e241]: 新增
+                    - button "编辑" [ref=e242] [cursor=pointer]:
+                      - generic [ref=e243]: 编辑
+                    - button "删除" [ref=e244] [cursor=pointer]:
+                      - generic [ref=e245]: 删除
+              - row "MRO MRO 服务 2 2026-04-30T11:57:09 新增 编辑 删除" [ref=e246]:
+                - cell "MRO" [ref=e247]:
+                  - generic [ref=e248]: MRO
+                - cell "MRO" [ref=e249]:
+                  - generic [ref=e250]: MRO
+                - cell "服务" [ref=e251]:
+                  - generic [ref=e252]:
+                    - generic:
+                      - generic: 服务
+                - cell "2" [ref=e253]:
+                  - generic [ref=e254]: "2"
+                - cell [ref=e255]:
+                  - generic [ref=e257]:
+                    - switch [checked]
+                - cell "2026-04-30T11:57:09" [ref=e260]:
+                  - generic [ref=e261]: 2026-04-30T11:57:09
+                - cell [ref=e262]
+                - cell "新增 编辑 删除" [ref=e263]:
+                  - generic [ref=e265]:
+                    - button "新增" [ref=e266] [cursor=pointer]:
+                      - generic [ref=e267]: 新增
+                    - button "编辑" [ref=e268] [cursor=pointer]:
+                      - generic [ref=e269]: 编辑
+                    - button "删除" [ref=e270] [cursor=pointer]:
+                      - generic [ref=e271]: 删除
+              - row "å·¥ç¨‹é¡¹ç›® GCXM 服务 3 2026-04-30T11:57:09 新增 编辑 删除" [ref=e272]:
+                - cell "å·¥ç¨‹é¡¹ç›®" [ref=e273]:
+                  - generic [ref=e274]: å·¥ç¨‹é¡¹ç›®
+                - cell "GCXM" [ref=e275]:
+                  - generic [ref=e276]: GCXM
+                - cell "服务" [ref=e277]:
+                  - generic [ref=e278]:
+                    - generic:
+                      - generic: 服务
+                - cell "3" [ref=e279]:
+                  - generic [ref=e280]: "3"
+                - cell [ref=e281]:
+                  - generic [ref=e283]:
+                    - switch [checked]
+                - cell "2026-04-30T11:57:09" [ref=e286]:
+                  - generic [ref=e287]: 2026-04-30T11:57:09
+                - cell [ref=e288]
+                - cell "新增 编辑 删除" [ref=e289]:
+                  - generic [ref=e291]:
+                    - button "新增" [ref=e292] [cursor=pointer]:
+                      - generic [ref=e293]: 新增
+                    - button "编辑" [ref=e294] [cursor=pointer]:
+                      - generic [ref=e295]: 编辑
+                    - button "删除" [ref=e296] [cursor=pointer]:
+                      - generic [ref=e297]: 删除
+              - 'row "æœåŠ¡ç±» FWL 服务 4 2026-04-30T11:57:09 新增 编辑 删除" [ref=e298]':
+                - 'cell "æœåŠ¡ç±»" [ref=e299]':
+                  - generic [ref=e300]: "æœ\x8dåŠ¡ç±»"
+                - cell "FWL" [ref=e301]:
+                  - generic [ref=e302]: FWL
+                - cell "服务" [ref=e303]:
+                  - generic [ref=e304]:
+                    - generic:
+                      - generic: 服务
+                - cell "4" [ref=e305]:
+                  - generic [ref=e306]: "4"
+                - cell [ref=e307]:
+                  - generic [ref=e309]:
+                    - switch [checked]
+                - cell "2026-04-30T11:57:09" [ref=e312]:
+                  - generic [ref=e313]: 2026-04-30T11:57:09
+                - cell [ref=e314]
+                - cell "新增 编辑 删除" [ref=e315]:
+                  - generic [ref=e317]:
+                    - button "新增" [ref=e318] [cursor=pointer]:
+                      - generic [ref=e319]: 新增
+                    - button "编辑" [ref=e320] [cursor=pointer]:
+                      - generic [ref=e321]: 编辑
+                    - button "删除" [ref=e322] [cursor=pointer]:
+                      - generic [ref=e323]: 删除
+        - img [ref=e327]

@@ -1,0 +1,10 @@
+{
+  "session_id": "231f3ed7-9b97-40a9-a998-2c24b22cdb97",
+  "ended_at": "2026-04-30T02:31:39.331Z",
+  "reason": "resume",
+  "agents_spawned": 11,
+  "agents_completed": 11,
+  "modes_used": [
+    "ralph"
+  ]
+}

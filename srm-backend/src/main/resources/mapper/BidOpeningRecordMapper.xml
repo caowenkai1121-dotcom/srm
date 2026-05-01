@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.BidOpeningRecordMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.BidOpeningRecord">
+        <id column="id" property="id"/>
+        <result column="project_id" property="projectId"/>
+        <result column="tender_id" property="tenderId"/>
+        <result column="supplier_id" property="supplierId"/>
+        <result column="supplier_name" property="supplierName"/>
+        <result column="tender_amount" property="tenderAmount"/>
+        <result column="open_time" property="openTime"/>
+        <result column="open_user" property="openUser"/>
+        <result column="is_valid" property="isValid"/>
+        <result column="invalid_reason" property="invalidReason"/>
+        <result column="remark" property="remark"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+    <select id="selectByProjectId" resultMap="BaseResultMap">
+        SELECT * FROM bid_opening_record
+        WHERE project_id = #{projectId}
+        ORDER BY tender_amount ASC
+    </select>
+
+    <select id="selectByTenderId" resultMap="BaseResultMap">
+        SELECT * FROM bid_opening_record
+        WHERE tender_id = #{tenderId}
+        LIMIT 1
+    </select>
+
+</mapper>

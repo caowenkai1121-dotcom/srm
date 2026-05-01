@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.SupplierRiskMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.SupplierRisk">
+        <id column="id" property="id"/>
+        <result column="supplier_id" property="supplierId"/>
+        <result column="risk_type" property="riskType"/>
+        <result column="risk_level" property="riskLevel"/>
+        <result column="risk_score" property="riskScore"/>
+        <result column="risk_content" property="riskContent"/>
+        <result column="handle_status" property="handleStatus"/>
+        <result column="process_type" property="processType"/>
+        <result column="handle_result" property="handleResult"/>
+        <result column="handle_time" property="handleTime"/>
+        <result column="handle_by" property="handleBy"/>
+        <result column="create_time" property="createTime"/>
+        <result column="create_by" property="createBy"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="update_by" property="updateBy"/>
+        <result column="deleted" property="deleted"/>
+        <result column="remark" property="remark"/>
+    </resultMap>
+
+    <resultMap id="RiskWithSupplierResultMap" type="com.hjxh.srm.entity.SupplierRisk" extends="BaseResultMap">
+        <result column="supplier_name" property="supplierName"/>
+        <result column="supplier_code" property="supplierCode"/>
+        <result column="risk_type_name" property="riskTypeName"/>
+        <result column="risk_level_name" property="riskLevelName"/>
+        <result column="status_name" property="statusName"/>
+    </resultMap>
+
+    <!-- 查询风险列表（带供应商信息） -->
+    <select id="selectRiskWithSupplier" resultMap="RiskWithSupplierResultMap">
+        SELECT sr.*, s.supplier_name, s.supplier_code,
+               CASE sr.risk_type
+                   WHEN 1 THEN '财务风险'
+                   WHEN 2 THEN '交付风险'
+                   WHEN 3 THEN '质量风险'
+                   WHEN 4 THEN '合规风险'
+                   ELSE '未知'
+               END AS risk_type_name,
+               CASE sr.risk_level
+                   WHEN 1 THEN '高风险'
+                   WHEN 2 THEN '中风险'
+                   WHEN 3 THEN '低风险'
+                   ELSE '未知'
+               END AS risk_level_name,
+               CASE sr.handle_status
+                   WHEN 0 THEN '待处理'
+                   WHEN 1 THEN '处理中'
+                   WHEN 2 THEN '已处理'
+                   WHEN 3 THEN '已忽略'
+                   ELSE '未知'
+               END AS status_name
+        FROM supplier_risk sr
+        LEFT JOIN supplier s ON sr.supplier_id = s.id
+        WHERE sr.deleted = 0
+        <if test="supplierName != null and supplierName != ''">
+            AND s.supplier_name LIKE CONCAT('%', #{supplierName}, '%')
+        </if>
+        <if test="riskLevel != null">
+            AND sr.risk_level = #{riskLevel}
+        </if>
+        <if test="riskType != null">
+            AND sr.risk_type = #{riskType}
+        </if>
+        ORDER BY sr.risk_level ASC, sr.create_time DESC
+    </select>
+
+    <!-- 查询风险详情（带供应商信息） -->
+    <select id="selectRiskDetailById" resultMap="RiskWithSupplierResultMap">
+        SELECT sr.*, s.supplier_name, s.supplier_code,
+               CASE sr.risk_type
+                   WHEN 1 THEN '财务风险'
+                   WHEN 2 THEN '交付风险'
+                   WHEN 3 THEN '质量风险'
+                   WHEN 4 THEN '合规风险'
+                   ELSE '未知'
+               END AS risk_type_name,
+               CASE sr.risk_level
+                   WHEN 1 THEN '高风险'
+                   WHEN 2 THEN '中风险'
+                   WHEN 3 THEN '低风险'
+                   ELSE '未知'
+               END AS risk_level_name,
+               CASE sr.handle_status
+                   WHEN 0 THEN '待处理'
+                   WHEN 1 THEN '处理中'
+                   WHEN 2 THEN '已处理'
+                   WHEN 3 THEN '已忽略'
+                   ELSE '未知'
+               END AS status_name
+        FROM supplier_risk sr
+        LEFT JOIN supplier s ON sr.supplier_id = s.id
+        WHERE sr.id = #{id} AND sr.deleted = 0
+    </select>
+
+</mapper>

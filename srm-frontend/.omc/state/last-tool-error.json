@@ -1,0 +1,7 @@
+{
+  "tool_name": "Read",
+  "tool_input_preview": "{\"file_path\":\"/opt/code/srm/srm-backend/src/main/java/com/hjxh/srm/entity/QualitySamplingPlan.java\"}",
+  "error": "File does not exist. Note: your current working directory is /opt/code/srm/srm-frontend.",
+  "timestamp": "2026-04-30T14:04:17.772Z",
+  "retry_count": 4
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.SupplierEvaluationConfigMapper">
+
+    <resultMap id="ConfigResultMap" type="com.hjxh.srm.entity.SupplierEvaluationConfig">
+        <id column="id" property="id"/>
+        <result column="config_name" property="configName"/>
+        <result column="config_code" property="configCode"/>
+        <result column="period_type" property="periodType"/>
+        <result column="quality_weight" property="qualityWeight"/>
+        <result column="cost_weight" property="costWeight"/>
+        <result column="delivery_weight" property="deliveryWeight"/>
+        <result column="service_weight" property="serviceWeight"/>
+        <result column="technology_weight" property="technologyWeight"/>
+        <result column="level_a_score" property="levelAScore"/>
+        <result column="level_b_score" property="levelBScore"/>
+        <result column="level_c_score" property="levelCScore"/>
+        <result column="is_default" property="isDefault"/>
+        <result column="status" property="status"/>
+        <result column="description" property="description"/>
+        <result column="create_time" property="createTime"/>
+        <result column="create_by" property="createBy"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="update_by" property="updateBy"/>
+        <result column="deleted" property="deleted"/>
+        <result column="remark" property="remark"/>
+    </resultMap>
+
+    <select id="selectDefaultConfig" resultMap="ConfigResultMap">
+        SELECT * FROM supplier_evaluation_config
+        WHERE deleted = 0 AND is_default = 1 AND status = 1
+        LIMIT 1
+    </select>
+
+    <select id="selectActiveConfigs" resultMap="ConfigResultMap">
+        SELECT * FROM supplier_evaluation_config
+        WHERE deleted = 0 AND status = 1
+        ORDER BY is_default DESC, create_time DESC
+    </select>
+
+</mapper>

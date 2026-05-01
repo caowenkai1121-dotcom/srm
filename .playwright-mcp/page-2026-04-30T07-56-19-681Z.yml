@@ -1,0 +1,11 @@
+- generic [ref=e4]:
+  - generic [ref=e5]: "404"
+  - heading "页面未找到" [level=2] [ref=e7]
+  - paragraph [ref=e8]: 抱歉，您访问的页面不存在或已被移除
+  - generic [ref=e9]:
+    - button "返回首页" [ref=e10] [cursor=pointer]:
+      - generic [ref=e11]: 返回首页
+    - button "返回上页" [ref=e13] [cursor=pointer]:
+      - generic [ref=e14]:
+        - img [ref=e16]
+        - text: 返回上页

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.SupplierPerformanceMapper">
+
+    <resultMap id="PerformanceResultMap" type="com.hjxh.srm.entity.SupplierPerformance" extends="BaseResultMap">
+        <result column="supplier_id" property="supplierId"/>
+        <result column="supplier_name" property="supplierName"/>
+        <result column="supplier_code" property="supplierCode"/>
+        <result column="supplier_level" property="supplierLevel"/>
+        <result column="period_type" property="periodType"/>
+        <result column="period_value" property="periodValue"/>
+        <result column="total_score" property="totalScore"/>
+        <result column="quality_score" property="qualityScore"/>
+        <result column="delivery_score" property="deliveryScore"/>
+        <result column="price_score" property="priceScore"/>
+        <result column="service_score" property="serviceScore"/>
+        <result column="cost_score" property="costScore"/>
+        <result column="technology_score" property="technologyScore"/>
+        <result column="config_id" property="configId"/>
+        <result column="ranking" property="ranking"/>
+        <result column="level" property="level"/>
+        <result column="evaluate_time" property="evaluateTime"/>
+        <result column="evaluator_name" property="evaluatorName"/>
+    </resultMap>
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.BaseEntity">
+        <id column="id" property="id"/>
+        <result column="create_time" property="createTime"/>
+        <result column="create_by" property="createBy"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="update_by" property="updateBy"/>
+        <result column="deleted" property="deleted"/>
+        <result column="remark" property="remark"/>
+    </resultMap>
+
+    <select id="selectPerformanceList" resultMap="PerformanceResultMap">
+        SELECT sp.*,
+               s.supplier_name,
+               s.supplier_code,
+               s.supplier_level,
+               DATE_FORMAT(sp.create_time, '%Y-%m-%d %H:%i:%s') as evaluate_time
+        FROM supplier_performance sp
+        LEFT JOIN supplier s ON sp.supplier_id = s.id
+        WHERE sp.deleted = 0
+        <if test="supplierName != null and supplierName != ''">
+            AND s.supplier_name LIKE CONCAT('%', #{supplierName}, '%')
+        </if>
+        <if test="year != null and year != ''">
+            AND sp.period_value LIKE CONCAT(#{year}, '%')
+        </if>
+        <if test="supplierLevel != null">
+            AND s.supplier_level = #{supplierLevel}
+        </if>
+        ORDER BY sp.create_time DESC
+    </select>
+
+    <select id="selectHistoryBySupplierId" resultMap="PerformanceResultMap">
+        SELECT sp.*,
+               s.supplier_name,
+               s.supplier_code,
+               DATE_FORMAT(sp.create_time, '%Y-%m-%d %H:%i:%s') as evaluate_time,
+               sp.create_by as evaluator_name
+        FROM supplier_performance sp
+        LEFT JOIN supplier s ON sp.supplier_id = s.id
+        WHERE sp.deleted = 0
+          AND sp.supplier_id = #{supplierId}
+        ORDER BY sp.create_time DESC
+    </select>
+
+    <select id="selectPerformanceDetailById" resultMap="PerformanceResultMap">
+        SELECT sp.*,
+               s.supplier_name,
+               s.supplier_code,
+               s.supplier_level,
+               DATE_FORMAT(sp.create_time, '%Y-%m-%d %H:%i:%s') as evaluate_time,
+               sp.create_by as evaluator_name
+        FROM supplier_performance sp
+        LEFT JOIN supplier s ON sp.supplier_id = s.id
+        WHERE sp.id = #{id} AND sp.deleted = 0
+    </select>
+
+</mapper>

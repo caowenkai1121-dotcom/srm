@@ -1,0 +1,35 @@
+{
+  "agents": [
+    {
+      "agent_id": "a30f1263a4eef2ad9",
+      "agent_type": "Explore",
+      "started_at": "2026-04-30T08:54:17.574Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-04-30T09:00:29.833Z",
+      "duration_ms": 372259
+    },
+    {
+      "agent_id": "a911cfed0d96bca33",
+      "agent_type": "Explore",
+      "started_at": "2026-04-30T14:50:20.768Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-04-30T14:54:04.641Z",
+      "duration_ms": 223873
+    },
+    {
+      "agent_id": "a93fdbebff5a1aa72",
+      "agent_type": "Explore",
+      "started_at": "2026-04-30T14:50:20.979Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-04-30T14:59:33.245Z",
+      "duration_ms": 552266
+    }
+  ],
+  "total_spawned": 3,
+  "total_completed": 3,
+  "total_failed": 0,
+  "last_updated": "2026-04-30T15:37:47.336Z"
+}

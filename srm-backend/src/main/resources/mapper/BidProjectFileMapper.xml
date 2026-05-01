@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.BidProjectFileMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.BidProjectFile">
+        <id column="id" property="id"/>
+        <result column="project_id" property="projectId"/>
+        <result column="file_type" property="fileType"/>
+        <result column="file_name" property="fileName"/>
+        <result column="file_path" property="filePath"/>
+        <result column="file_size" property="fileSize"/>
+        <result column="file_ext" property="fileExt"/>
+        <result column="upload_time" property="uploadTime"/>
+        <result column="upload_user" property="uploadUser"/>
+        <result column="download_count" property="downloadCount"/>
+        <result column="is_public" property="isPublic"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="deleted" property="deleted"/>
+    </resultMap>
+
+    <select id="selectByProjectId" resultMap="BaseResultMap">
+        SELECT * FROM bid_project_file
+        WHERE project_id = #{projectId} AND deleted = 0
+        ORDER BY file_type ASC, upload_time DESC
+    </select>
+
+</mapper>

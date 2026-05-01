@@ -1,0 +1,290 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1777511535820,
+  "projectRoot": "/opt/code/srm/srm-frontend",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "vue",
+        "version": "3.3.4",
+        "category": "frontend"
+      },
+      {
+        "name": "playwright",
+        "version": "1.59.1",
+        "category": "testing"
+      },
+      {
+        "name": "vite",
+        "version": "4.4.9",
+        "category": "build"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": "npm run build 2>&1 | tail -5",
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": "npm run dev",
+    "scripts": {
+      "dev": "vite",
+      "build": "vite build",
+      "preview": "vite preview"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": "type-based"
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "src"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "dist": {
+      "path": "dist",
+      "purpose": "Distribution/build output",
+      "fileCount": 1,
+      "lastAccessed": 1777511535806,
+      "keyFiles": [
+        "index.html"
+      ]
+    },
+    "e2e": {
+      "path": "e2e",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1777511535807,
+      "keyFiles": [
+        "supplier-test.spec.js"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 2,
+      "lastAccessed": 1777511535813,
+      "keyFiles": [
+        "App.vue",
+        "main.js"
+      ]
+    },
+    "test-results": {
+      "path": "test-results",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1777511535816,
+      "keyFiles": []
+    },
+    "dist/assets": {
+      "path": "dist/assets",
+      "purpose": "Static assets",
+      "fileCount": 83,
+      "lastAccessed": 1777511535817,
+      "keyFiles": [
+        "404-28cf4ef4.css",
+        "404-4979c88a.js",
+        "analysis-6dafab61.js"
+      ]
+    },
+    "src/api": {
+      "path": "src/api",
+      "purpose": "API routes",
+      "fileCount": 12,
+      "lastAccessed": 1777511535817,
+      "keyFiles": [
+        "analysis.js",
+        "auth.js",
+        "bidding.js"
+      ]
+    },
+    "src/assets": {
+      "path": "src/assets",
+      "purpose": "Static assets",
+      "fileCount": 3,
+      "lastAccessed": 1777511535818,
+      "keyFiles": [
+        "default-avatar.png",
+        "login-bg.jpg",
+        "logo.png"
+      ]
+    },
+    "src/components": {
+      "path": "src/components",
+      "purpose": "UI components",
+      "fileCount": 0,
+      "lastAccessed": 1777511535818,
+      "keyFiles": []
+    },
+    "src/utils": {
+      "path": "src/utils",
+      "purpose": "Utility functions",
+      "fileCount": 2,
+      "lastAccessed": 1777511535818,
+      "keyFiles": [
+        "auth.js",
+        "request.js"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src/utils/auth.ts",
+      "accessCount": 4,
+      "lastAccessed": 1777556656049,
+      "type": "file"
+    },
+    {
+      "path": "src/env.d.ts",
+      "accessCount": 3,
+      "lastAccessed": 1777517588150,
+      "type": "file"
+    },
+    {
+      "path": "tsconfig.node.json",
+      "accessCount": 3,
+      "lastAccessed": 1777517692096,
+      "type": "file"
+    },
+    {
+      "path": "src/main.ts",
+      "accessCount": 3,
+      "lastAccessed": 1777517785072,
+      "type": "file"
+    },
+    {
+      "path": "src/utils/request.ts",
+      "accessCount": 3,
+      "lastAccessed": 1777556656106,
+      "type": "file"
+    },
+    {
+      "path": "index.html",
+      "accessCount": 2,
+      "lastAccessed": 1777517558633,
+      "type": "file"
+    },
+    {
+      "path": "tsconfig.json",
+      "accessCount": 2,
+      "lastAccessed": 1777517692482,
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "accessCount": 2,
+      "lastAccessed": 1777517878112,
+      "type": "file"
+    },
+    {
+      "path": "playwright.config.js",
+      "accessCount": 2,
+      "lastAccessed": 1777521936328,
+      "type": "file"
+    },
+    {
+      "path": "e2e/supplier-test.spec.js",
+      "accessCount": 2,
+      "lastAccessed": 1777522218386,
+      "type": "file"
+    },
+    {
+      "path": "src/stores/user.js",
+      "accessCount": 2,
+      "lastAccessed": 1777556793458,
+      "type": "file"
+    },
+    {
+      "path": "src/types/api.d.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777517418289,
+      "type": "file"
+    },
+    {
+      "path": "src/composables/useTable.js",
+      "accessCount": 1,
+      "lastAccessed": 1777517429874,
+      "type": "file"
+    },
+    {
+      "path": "src/composables/useForm.js",
+      "accessCount": 1,
+      "lastAccessed": 1777517429889,
+      "type": "file"
+    },
+    {
+      "path": "src/composables/useTable.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777517465909,
+      "type": "file"
+    },
+    {
+      "path": "src/composables/useForm.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777517466317,
+      "type": "file"
+    },
+    {
+      "path": "src/api/supplier.js",
+      "accessCount": 1,
+      "lastAccessed": 1777517479169,
+      "type": "file"
+    },
+    {
+      "path": "src/utils/request.js",
+      "accessCount": 1,
+      "lastAccessed": 1777517479198,
+      "type": "file"
+    },
+    {
+      "path": "src/router/index.js",
+      "accessCount": 1,
+      "lastAccessed": 1777517540200,
+      "type": "file"
+    },
+    {
+      "path": "src/utils/auth.js",
+      "accessCount": 1,
+      "lastAccessed": 1777517564670,
+      "type": "file"
+    },
+    {
+      "path": "vite.config.ts",
+      "accessCount": 1,
+      "lastAccessed": 1777517601881,
+      "type": "file"
+    },
+    {
+      "path": "Dockerfile.nginx.conf",
+      "accessCount": 1,
+      "lastAccessed": 1777522210931,
+      "type": "file"
+    },
+    {
+      "path": "src/api/auth.js",
+      "accessCount": 1,
+      "lastAccessed": 1777556639358,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

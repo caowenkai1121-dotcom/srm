@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.BidEvaluationScoreMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.BidEvaluationScore">
+        <id column="id" property="id"/>
+        <result column="project_id" property="projectId"/>
+        <result column="tender_id" property="tenderId"/>
+        <result column="criteria_id" property="criteriaId"/>
+        <result column="evaluator_id" property="evaluatorId"/>
+        <result column="score" property="score"/>
+        <result column="score_reason" property="scoreReason"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+    <select id="selectByTenderId" resultMap="BaseResultMap">
+        SELECT * FROM bid_evaluation_score
+        WHERE tender_id = #{tenderId}
+        ORDER BY criteria_id ASC
+    </select>
+
+</mapper>

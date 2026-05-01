@@ -1,0 +1,111 @@
+/* 暗黑模式下额外的 Element Plus 深度覆盖 */
+html.dark .el-table {
+  --el-table-bg-color: var(--bg-card);
+  --el-table-tr-bg-color: var(--bg-card);
+  --el-table-header-bg-color: var(--bg-hover);
+  --el-table-text-color: var(--color-text-primary);
+  --el-table-border-color: var(--border-color);
+  --el-table-row-hover-bg-color: rgba(37, 99, 235, 0.08);
+}
+
+html.dark .el-dialog {
+  --el-dialog-bg-color: var(--bg-card);
+}
+
+html.dark .el-drawer {
+  --el-drawer-bg-color: var(--bg-card);
+}
+
+html.dark .el-popper {
+  --el-bg-color-overlay: var(--bg-card);
+}
+
+html.dark .el-select-dropdown {
+  background: var(--bg-card);
+}
+
+html.dark .el-select-dropdown__item {
+  color: var(--color-text-primary);
+}
+
+html.dark .el-select-dropdown__item:hover {
+  background: var(--bg-hover);
+}
+
+html.dark .el-dropdown-menu {
+  background: var(--bg-card);
+}
+
+html.dark .el-dropdown-menu__item {
+  color: var(--color-text-primary);
+}
+
+html.dark .el-dropdown-menu__item:hover {
+  background: var(--bg-hover);
+}
+
+html.dark .el-picker-panel {
+  background: var(--bg-card);
+  color: var(--color-text-primary);
+}
+
+html.dark .el-input__wrapper {
+  background: var(--bg-card);
+  box-shadow: none;
+}
+
+html.dark .el-input__inner {
+  color: var(--color-text-primary);
+}
+
+html.dark .el-button--default {
+  --el-button-bg-color: var(--bg-card);
+  --el-button-border-color: var(--border-color);
+  --el-button-text-color: var(--color-text-regular);
+}
+
+html.dark .el-button--default:hover {
+  --el-button-hover-bg-color: var(--bg-hover);
+  --el-button-hover-border-color: var(--color-primary);
+  --el-button-hover-text-color: var(--color-primary);
+}
+
+html.dark .el-pagination .btn-prev,
+html.dark .el-pagination .btn-next {
+  background: var(--bg-card);
+  color: var(--color-text-regular);
+}
+
+html.dark .el-pager li {
+  background: var(--bg-card);
+  color: var(--color-text-regular);
+}
+
+html.dark .el-pager li:hover {
+  color: var(--color-primary);
+}
+
+html.dark .el-checkbox__inner,
+html.dark .el-radio__inner {
+  background: var(--bg-card);
+}
+
+html.dark .el-tabs__item {
+  color: var(--color-text-secondary);
+}
+
+html.dark .el-form-item__label {
+  color: var(--color-text-regular);
+}
+
+html.dark .el-message {
+  background: var(--bg-card);
+}
+
+html.dark .el-message-box {
+  background: var(--bg-card);
+}
+
+html.dark .el-loading-mask {
+  background-color: rgba(0, 0, 0, 0.5);
+}

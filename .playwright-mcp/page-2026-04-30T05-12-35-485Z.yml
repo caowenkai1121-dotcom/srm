@@ -1,0 +1,40 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e9]: SRM
+      - heading "皇家小虎" [level=2] [ref=e10]
+      - paragraph [ref=e11]: 供应商关系管理平台
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - img [ref=e16]
+          - generic [ref=e18]: 智能供应商管理
+        - generic [ref=e19]:
+          - img [ref=e22]
+          - generic [ref=e24]: 全流程采购协同
+        - generic [ref=e25]:
+          - img [ref=e28]
+          - generic [ref=e30]: 数据驱动决策
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - heading "欢迎回来" [level=3] [ref=e33]
+        - paragraph [ref=e34]: 请登录您的账号
+      - generic [ref=e35]:
+        - generic [ref=e39]:
+          - img [ref=e42]
+          - textbox "请输入用户名" [ref=e44]: admin
+        - generic [ref=e48]:
+          - img [ref=e51]
+          - textbox "请输入密码" [ref=e54]: "123456"
+          - img [ref=e57] [cursor=pointer]
+        - generic [ref=e60]:
+          - generic [ref=e61] [cursor=pointer]:
+            - generic [ref=e62]:
+              - checkbox "记住我"
+            - generic [ref=e64]: 记住我
+          - generic [ref=e66] [cursor=pointer]: 忘记密码？
+        - button "登 录" [ref=e67] [cursor=pointer]:
+          - generic [ref=e68]: 登 录
+      - generic [ref=e69]:
+        - img [ref=e71]
+        - generic [ref=e73]: 演示账号：admin / 123456
+  - generic [ref=e74]: © 2026 皇家小虎 版权所有

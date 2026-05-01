@@ -1,0 +1,12 @@
+## Handoff: team-exec → team-verify
+- **Decided**: 实现完整的三路并行升级，后端27个新文件，前端12+个新文件
+- **Rejected**: 无
+- **Risks**: Docker重建需要验证数据库迁移SQL兼容性；WebSocket配置需确保与Spring Security兼容
+- **Files**: 
+  - 后端: ESG/Carbon/Activity/WebSocket/Notification/RiskPrediction模块
+  - 前端: CSS变量系统、主题切换、CAPA/发展计划/供应商订单页面、PWA
+- **Remaining**: 
+  - Docker镜像重建
+  - 数据库SQL迁移执行
+  - 功能完整性验证
+  - 前端暗黑模式在所有页面的适配

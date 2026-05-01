@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.SourcingRequestItemMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.SourcingRequestItem">
+        <id column="id" property="id"/>
+        <result column="request_id" property="requestId"/>
+        <result column="item_code" property="itemCode"/>
+        <result column="item_name" property="itemName"/>
+        <result column="specification" property="specification"/>
+        <result column="unit" property="unit"/>
+        <result column="quantity" property="quantity"/>
+        <result column="estimated_price" property="estimatedPrice"/>
+        <result column="estimated_amount" property="estimatedAmount"/>
+        <result column="delivery_date" property="deliveryDate"/>
+        <result column="quality_requirement" property="qualityRequirement"/>
+        <result column="technical_params" property="technicalParams"/>
+        <result column="remark" property="remark"/>
+        <result column="sort" property="sort"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="deleted" property="deleted"/>
+    </resultMap>
+
+</mapper>

@@ -1,0 +1,20 @@
+## Handoff: team-plan → team-exec
+- **Decided**: 
+  - 三路并行的全方位升级策略：前端UI、后端AI、供应商门户
+  - 基于2026年SRM行业最佳实践：AI风险预测、ESG追踪、实时协作、PWA移动端
+  - 前端采用Element Plus深度定制 + 暗黑模式 + 现代化卡片设计
+  - 后端新增WebSocket、AI风险引擎、ESG模块
+  - 供应商门户独立增强，包含8D CAPA工作流
+- **Rejected**: 
+  - 全量替换前端框架（Element Plus生态成熟）
+  - 引入机器学习框架（先用统计算法实现AI预测）
+  - 拆分微服务（保持单体架构，避免过工程化）
+- **Risks**: 
+  - Docker构建需要确保依赖兼容性
+  - 前端改动可能影响现有功能
+  - 后端新增表需要数据库迁移脚本
+- **Files**: DELIVERY.md, docker-compose.yml, 全部源码
+- **Remaining**: 
+  - 数据库迁移脚本
+  - Docker镜像重新构建
+  - 全面测试验证

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.BidAwardRecordMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.BidAwardRecord">
+        <id column="id" property="id"/>
+        <result column="project_id" property="projectId"/>
+        <result column="supplier_id" property="supplierId"/>
+        <result column="supplier_name" property="supplierName"/>
+        <result column="award_amount" property="awardAmount"/>
+        <result column="award_date" property="awardDate"/>
+        <result column="award_method" property="awardMethod"/>
+        <result column="award_reason" property="awardReason"/>
+        <result column="contract_id" property="contractId"/>
+        <result column="notice_sent" property="noticeSent"/>
+        <result column="notice_send_time" property="noticeSendTime"/>
+        <result column="bond_refund_status" property="bondRefundStatus"/>
+        <result column="bond_refund_time" property="bondRefundTime"/>
+        <result column="remark" property="remark"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="create_by" property="createBy"/>
+        <result column="deleted" property="deleted"/>
+    </resultMap>
+
+    <select id="selectByProjectId" resultMap="BaseResultMap">
+        SELECT * FROM bid_award_record
+        WHERE project_id = #{projectId} AND deleted = 0
+        LIMIT 1
+    </select>
+
+</mapper>

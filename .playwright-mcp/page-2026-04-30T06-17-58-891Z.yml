@@ -1,0 +1,276 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e7]: 虎
+        - generic [ref=e8]: 皇家小虎SRM
+      - menubar [ref=e12]:
+        - menuitem "首页" [ref=e13] [cursor=pointer]:
+          - generic [ref=e15]: 首页
+        - menuitem "系统管理" [expanded] [ref=e16]:
+          - generic [ref=e17] [cursor=pointer]:
+            - img [ref=e19]
+            - generic [ref=e21]: 系统管理
+            - img [ref=e23]
+          - menu [ref=e341]:
+            - menuitem "用户管理" [ref=e25] [cursor=pointer]:
+              - img [ref=e27]
+              - generic [ref=e29]: 用户管理
+            - menuitem "角色管理" [ref=e30] [cursor=pointer]:
+              - generic [ref=e32]: 角色管理
+            - menuitem "权限管理" [ref=e33] [cursor=pointer]:
+              - img [ref=e35]
+              - generic [ref=e38]: 权限管理
+            - menuitem "部门管理" [ref=e39] [cursor=pointer]:
+              - img [ref=e41]
+              - generic [ref=e45]: 部门管理
+            - menuitem "在线用户" [ref=e46] [cursor=pointer]:
+              - generic [ref=e48]: 在线用户
+            - menuitem "操作日志" [ref=e49] [cursor=pointer]:
+              - img [ref=e51]
+              - generic [ref=e53]: 操作日志
+        - menuitem "供应商管理" [ref=e54]:
+          - generic [ref=e55] [cursor=pointer]:
+            - img [ref=e57]
+            - generic [ref=e61]: 供应商管理
+            - img [ref=e63]
+        - menuitem "采购寻源" [ref=e65]:
+          - generic [ref=e66] [cursor=pointer]:
+            - img [ref=e68]
+            - generic [ref=e70]: 采购寻源
+            - img [ref=e72]
+        - menuitem "供应商门户" [ref=e74]:
+          - generic [ref=e75] [cursor=pointer]:
+            - img [ref=e77]
+            - generic [ref=e81]: 供应商门户
+            - img [ref=e83]
+        - menuitem "质量管理" [ref=e85]:
+          - generic [ref=e86] [cursor=pointer]:
+            - img [ref=e88]
+            - generic [ref=e91]: 质量管理
+            - img [ref=e93]
+        - menuitem "财务管理" [ref=e95]:
+          - generic [ref=e96] [cursor=pointer]:
+            - img [ref=e98]
+            - generic [ref=e102]: 财务管理
+            - img [ref=e104]
+        - menuitem "消息通知" [ref=e106] [cursor=pointer]:
+          - img [ref=e108]
+          - generic [ref=e112]: 消息通知
+        - menuitem "数据分析" [ref=e113]:
+          - generic [ref=e114] [cursor=pointer]:
+            - generic [ref=e116]: 数据分析
+            - img [ref=e118]
+    - generic [ref=e122]:
+      - generic [ref=e123]:
+        - navigation "面包屑" [ref=e125]:
+          - generic [ref=e126]:
+            - link "系统管理" [ref=e127]
+            - text: /
+          - link "用户管理" [ref=e129]
+        - generic [ref=e130]:
+          - generic [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]:
+              - img
+            - superscript [ref=e136]: "12"
+          - superscript [ref=e139] [cursor=pointer]: "3"
+          - img [ref=e142] [cursor=pointer]
+          - 'button "ç³»ç»Ÿç®¡ç†å‘˜ 管理员" [ref=e145] [cursor=pointer]':
+            - img [ref=e147]
+            - generic [ref=e148]:
+              - generic [ref=e149]: "ç³»ç»Ÿç®¡ç\x90†å‘˜"
+              - generic [ref=e150]: 管理员
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - generic [ref=e155]:
+            - heading "用户管理" [level=2] [ref=e156]
+            - paragraph [ref=e157]: 管理系统用户账号、权限分配等信息
+          - generic [ref=e158]:
+            - button "新增用户" [ref=e159] [cursor=pointer]:
+              - generic [ref=e160]:
+                - img [ref=e162]
+                - text: 新增用户
+            - button "导出" [ref=e164] [cursor=pointer]:
+              - generic [ref=e165]:
+                - img [ref=e167]
+                - text: 导出
+        - generic [ref=e169]:
+          - generic [ref=e170] [cursor=pointer]:
+            - img [ref=e173]
+            - generic [ref=e175]:
+              - generic [ref=e176]: "2"
+              - generic [ref=e177]: 用户总数
+          - generic [ref=e178] [cursor=pointer]:
+            - img [ref=e181]
+            - generic [ref=e184]:
+              - generic [ref=e185]: "2"
+              - generic [ref=e186]: 启用用户
+          - generic [ref=e187] [cursor=pointer]:
+            - img [ref=e190]
+            - generic [ref=e192]:
+              - generic [ref=e193]: "2"
+              - generic [ref=e194]: 内部用户
+          - generic [ref=e195] [cursor=pointer]:
+            - img [ref=e198]
+            - generic [ref=e202]:
+              - generic [ref=e203]: "0"
+              - generic [ref=e204]: 供应商用户
+        - generic [ref=e206]:
+          - generic [ref=e207]:
+            - generic [ref=e208]: 用户名
+            - generic [ref=e211]:
+              - img [ref=e214]
+              - textbox "用户名" [ref=e216]:
+                - /placeholder: 请输入用户名
+          - generic [ref=e217]:
+            - generic [ref=e218]: 姓名
+            - generic [ref=e221]:
+              - img [ref=e224]
+              - textbox "姓名" [ref=e226]:
+                - /placeholder: 请输入姓名
+          - generic [ref=e227]:
+            - generic [ref=e228]: 手机号
+            - generic [ref=e231]:
+              - img [ref=e234]
+              - textbox "手机号" [ref=e236]:
+                - /placeholder: 请输入手机号
+          - generic [ref=e237]:
+            - generic [ref=e238]: 状态
+            - generic [ref=e241] [cursor=pointer]:
+              - generic:
+                - combobox "状态" [ref=e243]
+                - generic [ref=e244]: 全部状态
+              - img [ref=e247]
+          - generic [ref=e249]:
+            - generic [ref=e250]: 用户类型
+            - generic [ref=e253] [cursor=pointer]:
+              - generic:
+                - combobox "用户类型" [ref=e255]
+                - generic [ref=e256]: 全部类型
+              - img [ref=e259]
+          - generic [ref=e262]:
+            - button "查询" [ref=e263] [cursor=pointer]:
+              - generic [ref=e264]:
+                - img [ref=e266]
+                - text: 查询
+            - button "重置" [ref=e268] [cursor=pointer]:
+              - generic [ref=e269]:
+                - img [ref=e271]
+                - text: 重置
+        - generic [ref=e273]:
+          - generic [ref=e275]:
+            - table [ref=e277]:
+              - rowgroup [ref=e288]:
+                - row "用户名 姓名 部门 手机号 邮箱 用户类型 状态 创建时间 操作" [ref=e289]:
+                  - columnheader "用户名" [ref=e290]:
+                    - generic [ref=e291]: 用户名
+                  - columnheader "姓名" [ref=e292]:
+                    - generic [ref=e293]: 姓名
+                  - columnheader "部门" [ref=e294]:
+                    - generic [ref=e295]: 部门
+                  - columnheader "手机号" [ref=e296]:
+                    - generic [ref=e297]: 手机号
+                  - columnheader "邮箱" [ref=e298]:
+                    - generic [ref=e299]: 邮箱
+                  - columnheader "用户类型" [ref=e300]:
+                    - generic [ref=e301]: 用户类型
+                  - columnheader "状态" [ref=e302]:
+                    - generic [ref=e303]: 状态
+                  - columnheader "创建时间" [ref=e304]:
+                    - generic [ref=e305]: 创建时间
+                  - columnheader "操作" [ref=e306]:
+                    - generic [ref=e307]: 操作
+            - table [ref=e342]:
+              - rowgroup [ref=e353]:
+                - row "测 testuser01 测试用户01 - 13800138001 test01@srm.com 内部用户 2026-04-30 14:17:57 编辑 角色 更多" [ref=e524]:
+                  - cell "测 testuser01" [ref=e525]:
+                    - generic [ref=e357]:
+                      - generic [ref=e358]: 测
+                      - generic [ref=e359]: testuser01
+                  - cell "测试用户01" [ref=e526]:
+                    - generic [ref=e361]: 测试用户01
+                  - cell "-" [ref=e362]:
+                    - generic [ref=e363]: "-"
+                  - cell "13800138001" [ref=e527]:
+                    - generic [ref=e365]: "13800138001"
+                  - cell "test01@srm.com" [ref=e528]:
+                    - generic [ref=e367]: test01@srm.com
+                  - cell "内部用户" [ref=e368]:
+                    - generic [ref=e398]: 内部用户
+                  - cell [ref=e370]:
+                    - generic [ref=e372]:
+                      - switch [checked]
+                  - cell "2026-04-30 14:17:57" [ref=e529]:
+                    - generic [ref=e376]: 2026-04-30 14:17:57
+                  - cell "编辑 角色 更多" [ref=e377]:
+                    - generic [ref=e379]:
+                      - button "编辑" [ref=e380] [cursor=pointer]:
+                        - generic [ref=e381]:
+                          - img [ref=e383]
+                          - text: 编辑
+                      - button "角色" [ref=e386] [cursor=pointer]:
+                        - generic [ref=e387]:
+                          - img [ref=e389]
+                          - text: 角色
+                      - button "更多" [ref=e392] [cursor=pointer]:
+                        - generic [ref=e393]:
+                          - text: 更多
+                          - img [ref=e395]
+                - 'row "ç admin ç³»ç»Ÿç®¡ç†å‘˜ - - - 内部用户 2026-04-30 11:57:09 编辑 角色 更多" [ref=e530]':
+                  - cell "ç admin" [ref=e531]:
+                    - generic [ref=e533]:
+                      - generic [ref=e534]: ç
+                      - generic [ref=e535]: admin
+                  - 'cell "ç³»ç»Ÿç®¡ç†å‘˜" [ref=e536]':
+                    - generic [ref=e537]: "ç³»ç»Ÿç®¡ç\x90†å‘˜"
+                  - cell "-" [ref=e538]:
+                    - generic [ref=e539]: "-"
+                  - cell "-" [ref=e540]:
+                    - generic [ref=e541]: "-"
+                  - cell "-" [ref=e542]:
+                    - generic [ref=e543]: "-"
+                  - cell "内部用户" [ref=e544]:
+                    - generic [ref=e545]:
+                      - generic:
+                        - generic: 内部用户
+                  - cell [ref=e546]:
+                    - generic [ref=e548]:
+                      - switch [checked]
+                  - cell "2026-04-30 11:57:09" [ref=e551]:
+                    - generic [ref=e552]: 2026-04-30 11:57:09
+                  - cell "编辑 角色 更多" [ref=e553]:
+                    - generic [ref=e555]:
+                      - button "编辑" [ref=e556] [cursor=pointer]:
+                        - generic [ref=e557]:
+                          - img [ref=e559]
+                          - text: 编辑
+                      - button "角色" [ref=e562] [cursor=pointer]:
+                        - generic [ref=e563]:
+                          - img [ref=e565]
+                          - text: 角色
+                      - button "更多" [ref=e568] [cursor=pointer]:
+                        - generic [ref=e569]:
+                          - text: 更多
+                          - img [ref=e571]
+          - generic [ref=e319]:
+            - generic [ref=e320]: 共 2 条
+            - generic [ref=e323] [cursor=pointer]:
+              - generic:
+                - combobox [ref=e325]
+                - generic [ref=e326]: 10条/页
+              - img [ref=e329]
+            - button "上一页" [disabled] [ref=e331]:
+              - generic:
+                - img
+            - list [ref=e332]:
+              - listitem "第 1 页" [ref=e333]: "1"
+            - button "下一页" [disabled] [ref=e334]:
+              - generic:
+                - img
+            - generic [ref=e335]:
+              - generic [ref=e336]: 前往
+              - spinbutton "页" [ref=e339]: "1"
+              - generic [ref=e340]: 页
+  - alert [ref=e573]:
+    - img [ref=e575]
+    - paragraph [ref=e577]: 新增成功

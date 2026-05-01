@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.BidTenderItemMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.BidTenderItem">
+        <id column="id" property="id"/>
+        <result column="tender_id" property="tenderId"/>
+        <result column="project_id" property="projectId"/>
+        <result column="project_item_id" property="projectItemId"/>
+        <result column="item_code" property="itemCode"/>
+        <result column="item_name" property="itemName"/>
+        <result column="specification" property="specification"/>
+        <result column="unit" property="unit"/>
+        <result column="quantity" property="quantity"/>
+        <result column="unit_price" property="unitPrice"/>
+        <result column="amount" property="amount"/>
+        <result column="tax_rate" property="taxRate"/>
+        <result column="tax_amount" property="taxAmount"/>
+        <result column="total_amount" property="totalAmount"/>
+        <result column="delivery_date" property="deliveryDate"/>
+        <result column="delivery_days" property="deliveryDays"/>
+        <result column="brand" property="brand"/>
+        <result column="origin" property="origin"/>
+        <result column="quality_commitment" property="qualityCommitment"/>
+        <result column="remark" property="remark"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="deleted" property="deleted"/>
+    </resultMap>
+
+    <select id="selectByTenderId" resultMap="BaseResultMap">
+        SELECT * FROM bid_tender_item
+        WHERE tender_id = #{tenderId} AND deleted = 0
+        ORDER BY id ASC
+    </select>
+
+</mapper>

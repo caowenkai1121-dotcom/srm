@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.BidAnnouncementMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.BidAnnouncement">
+        <id column="id" property="id"/>
+        <result column="project_id" property="projectId"/>
+        <result column="announcement_type" property="announcementType"/>
+        <result column="announcement_title" property="announcementTitle"/>
+        <result column="announcement_content" property="announcementContent"/>
+        <result column="publish_time" property="publishTime"/>
+        <result column="publish_status" property="publishStatus"/>
+        <result column="view_count" property="viewCount"/>
+        <result column="files" property="files"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="create_by" property="createBy"/>
+        <result column="deleted" property="deleted"/>
+    </resultMap>
+
+    <select id="selectByProjectId" resultMap="BaseResultMap">
+        SELECT * FROM bid_announcement
+        WHERE project_id = #{projectId} AND deleted = 0
+        ORDER BY create_time DESC
+    </select>
+
+</mapper>

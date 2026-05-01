@@ -1,0 +1,164 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e7]: 虎
+      - generic [ref=e8]: 皇家小虎SRM
+    - menubar [ref=e12]:
+      - menuitem "首页" [ref=e13] [cursor=pointer]:
+        - generic [ref=e15]: 首页
+      - menuitem "系统管理" [ref=e16]:
+        - generic [ref=e17] [cursor=pointer]:
+          - img [ref=e19]
+          - generic [ref=e21]: 系统管理
+          - img [ref=e23]
+      - menuitem "供应商管理" [ref=e25]:
+        - generic [ref=e26] [cursor=pointer]:
+          - img [ref=e28]
+          - generic [ref=e32]: 供应商管理
+          - img [ref=e34]
+      - menuitem "采购寻源" [ref=e36]:
+        - generic [ref=e37] [cursor=pointer]:
+          - img [ref=e39]
+          - generic [ref=e41]: 采购寻源
+          - img [ref=e43]
+      - menuitem "供应商门户" [ref=e45]:
+        - generic [ref=e46] [cursor=pointer]:
+          - img [ref=e48]
+          - generic [ref=e52]: 供应商门户
+          - img [ref=e54]
+      - menuitem "质量管理" [ref=e56]:
+        - generic [ref=e57] [cursor=pointer]:
+          - img [ref=e59]
+          - generic [ref=e62]: 质量管理
+          - img [ref=e64]
+      - menuitem "财务管理" [ref=e66]:
+        - generic [ref=e67] [cursor=pointer]:
+          - img [ref=e69]
+          - generic [ref=e73]: 财务管理
+          - img [ref=e75]
+      - menuitem "消息通知" [ref=e77] [cursor=pointer]:
+        - img [ref=e79]
+        - generic [ref=e83]: 消息通知
+      - menuitem "数据分析" [ref=e84]:
+        - generic [ref=e85] [cursor=pointer]:
+          - generic [ref=e87]: 数据分析
+          - img [ref=e89]
+  - generic [ref=e93]:
+    - generic [ref=e94]:
+      - navigation "面包屑" [ref=e96]:
+        - link "首页" [ref=e98]
+      - generic [ref=e99]:
+        - generic [ref=e100] [cursor=pointer]:
+          - generic [ref=e101]:
+            - img
+          - superscript [ref=e105]: "12"
+        - superscript [ref=e108] [cursor=pointer]: "3"
+        - img [ref=e111] [cursor=pointer]
+        - 'button "ç³»ç»Ÿç®¡ç†å‘˜ 管理员" [ref=e114] [cursor=pointer]':
+          - img [ref=e116]
+          - generic [ref=e117]:
+            - generic [ref=e118]: "ç³»ç»Ÿç®¡ç\x90†å‘˜"
+            - generic [ref=e119]: 管理员
+    - generic [ref=e122]:
+      - generic [ref=e123]:
+        - generic [ref=e125] [cursor=pointer]:
+          - img [ref=e128]
+          - generic [ref=e132]:
+            - generic [ref=e133]: 供应商总数
+            - generic [ref=e136]:
+              - img [ref=e138]
+              - generic [ref=e140]: 5.2%
+              - generic [ref=e141]: 较上月
+        - generic [ref=e143] [cursor=pointer]:
+          - img [ref=e146]
+          - generic [ref=e148]:
+            - generic [ref=e149]: 活跃招标
+            - generic [ref=e152]:
+              - img [ref=e154]
+              - generic [ref=e156]: 8.1%
+              - generic [ref=e157]: 较上月
+        - generic [ref=e159] [cursor=pointer]:
+          - img [ref=e162]
+          - generic [ref=e164]:
+            - generic [ref=e165]: 待审批合同
+            - generic [ref=e168]:
+              - img [ref=e170]
+              - generic [ref=e172]: 3.5%
+              - generic [ref=e173]: 较上月
+        - generic [ref=e175] [cursor=pointer]:
+          - img [ref=e178]
+          - generic [ref=e182]:
+            - generic [ref=e183]: 本月采购额
+            - generic [ref=e186]:
+              - img [ref=e188]
+              - generic [ref=e190]: 12.5%
+              - generic [ref=e191]: 较上月
+      - generic [ref=e192]:
+        - generic [ref=e193]:
+          - generic [ref=e194]:
+            - generic [ref=e195]:
+              - img [ref=e197]
+              - generic [ref=e200]: 供应商状态分布
+            - button "刷新" [disabled]:
+              - generic:
+                - img
+              - generic:
+                - generic:
+                  - img
+                - text: 刷新
+          - img [ref=e204]
+        - generic [ref=e206]:
+          - generic [ref=e207]:
+            - generic [ref=e208]:
+              - img [ref=e210]
+              - generic [ref=e212]: 采购趋势
+            - radiogroup "radio-group" [ref=e213]:
+              - generic [ref=e214]:
+                - radio "本周"
+                - generic [ref=e215] [cursor=pointer]: 本周
+              - generic [ref=e216]:
+                - radio "本月" [checked]
+                - generic [ref=e217] [cursor=pointer]: 本月
+              - generic [ref=e218]:
+                - radio "本年"
+                - generic [ref=e219] [cursor=pointer]: 本年
+          - img [ref=e223]
+      - generic [ref=e225]:
+        - generic [ref=e226]:
+          - generic [ref=e227]:
+            - generic [ref=e228]:
+              - img [ref=e230]
+              - generic [ref=e234]: 最近供应商动态
+            - button "查看全部" [ref=e235] [cursor=pointer]:
+              - generic [ref=e236]: 查看全部
+          - generic [ref=e237]:
+            - generic [ref=e240]:
+              - generic [ref=e241]: 华鑫科技
+              - generic [ref=e242]: 完成供应商资质年审
+              - generic [ref=e243]: 10分钟前
+            - generic [ref=e246]:
+              - generic [ref=e247]: 明达电子
+              - generic [ref=e248]: 提交了新的报价方案
+              - generic [ref=e249]: 30分钟前
+            - generic [ref=e252]:
+              - generic [ref=e253]: 永固五金
+              - generic [ref=e254]: 合同即将到期，需要续签
+              - generic [ref=e255]: 1小时前
+            - generic [ref=e258]:
+              - generic [ref=e259]: 中联物流
+              - generic [ref=e260]: 物流绩效评分更新
+              - generic [ref=e261]: 2小时前
+            - generic [ref=e264]:
+              - generic [ref=e265]: 耀华塑胶
+              - generic [ref=e266]: 产品质检报告已生成
+              - generic [ref=e267]: 3小时前
+        - generic [ref=e268]:
+          - generic [ref=e269]:
+            - generic [ref=e270]:
+              - img [ref=e272]
+              - generic [ref=e276]: 待办事项
+            - superscript [ref=e278]: "0"
+          - generic [ref=e283]: 暂无待办事项
+      - button [ref=e284] [cursor=pointer]:
+        - img [ref=e287]
+      - img [ref=e291]

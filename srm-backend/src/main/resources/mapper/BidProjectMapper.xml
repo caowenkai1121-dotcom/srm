@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hjxh.srm.mapper.BidProjectMapper">
+
+    <resultMap id="BaseResultMap" type="com.hjxh.srm.entity.BidProject">
+        <id column="id" property="id"/>
+        <result column="project_code" property="projectCode"/>
+        <result column="project_name" property="projectName"/>
+        <result column="category_id" property="categoryId"/>
+        <result column="bid_type" property="bidType"/>
+        <result column="procurement_type" property="procurementType"/>
+        <result column="procurement_method" property="procurementMethod"/>
+        <result column="evaluation_method" property="evaluationMethod"/>
+        <result column="budget_amount" property="budgetAmount"/>
+        <result column="currency" property="currency"/>
+        <result column="bond_required" property="bondRequired"/>
+        <result column="bond_amount" property="bondAmount"/>
+        <result column="bond_deadline" property="bondDeadline"/>
+        <result column="max_rounds" property="maxRounds"/>
+        <result column="current_round" property="currentRound"/>
+        <result column="allow_partial_bid" property="allowPartialBid"/>
+        <result column="bid_start_time" property="bidStartTime"/>
+        <result column="bid_end_time" property="bidEndTime"/>
+        <result column="open_bid_time" property="openBidTime"/>
+        <result column="delivery_address" property="deliveryAddress"/>
+        <result column="delivery_requirement" property="deliveryRequirement"/>
+        <result column="payment_terms" property="paymentTerms"/>
+        <result column="contact_person" property="contactPerson"/>
+        <result column="contact_phone" property="contactPhone"/>
+        <result column="invited_supplier_count" property="invitedSupplierCount"/>
+        <result column="submitted_supplier_count" property="submittedSupplierCount"/>
+        <result column="lowest_bid_amount" property="lowestBidAmount"/>
+        <result column="highest_bid_amount" property="highestBidAmount"/>
+        <result column="winning_supplier_id" property="winningSupplierId"/>
+        <result column="winning_amount" property="winningAmount"/>
+        <result column="project_status" property="projectStatus"/>
+        <result column="flow_status" property="flowStatus"/>
+        <result column="flow_instance_id" property="flowInstanceId"/>
+        <result column="description" property="description"/>
+        <result column="requirements" property="requirements"/>
+        <result column="create_time" property="createTime"/>
+        <result column="create_by" property="createBy"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="update_by" property="updateBy"/>
+        <result column="deleted" property="deleted"/>
+        <result column="remark" property="remark"/>
+    </resultMap>
+
+</mapper>

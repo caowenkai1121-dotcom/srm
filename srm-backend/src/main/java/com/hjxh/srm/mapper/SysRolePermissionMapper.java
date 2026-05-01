@@ -1,0 +1,15 @@
+package com.hjxh.srm.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.hjxh.srm.entity.SysRolePermission;
+import org.apache.ibatis.annotations.Mapper;
+
+/**
+ * 角色权限关联Mapper
+ *
+ * @author hjxh
+ * @date 2024
+ */
+@Mapper
+public interface SysRolePermissionMapper extends BaseMapper<SysRolePermission> {
+}

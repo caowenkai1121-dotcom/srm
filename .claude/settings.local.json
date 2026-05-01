@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "Bash(curl -s http://localhost:8084/api/health)",
+      "Bash(curl -s http://localhost:8084/actuator/health)",
+      "Bash(mvn compile *)",
+      "Bash(npm run *)",
+      "Bash(npx vite *)",
+      "Bash(node node_modules/vite/bin/vite.js build)",
+      "Bash(docker-compose ps *)",
+      "Bash(docker-compose logs *)",
+      "Bash(docker exec *)",
+      "Bash(docker network *)",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s http://localhost:3003/)",
+      "Bash(curl *)",
+      "Bash(awk '{print \"构建产物:\", $NF, \"大小:\", $4/1024/1024, \"MB\"}')",
+      "Bash(awk '{print \"构建产物:\", $NF}')",
+      "mcp__plugin_oh-my-claudecode_t__state_write"
+    ]
+  }
+}
